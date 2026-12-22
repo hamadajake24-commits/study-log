@@ -1,0 +1,90 @@
+body {
+  font-family: "Segoe UI", Tahoma, sans-serif;
+  background: #f6f5f1;
+  color: #1d1d1b;
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 16px;
+}
+
+h1 {
+  font-size: 24px;
+  margin-bottom: 16px;
+}
+
+form {
+  background: white;
+  border: 1px solid #e3e1da;
+  border-radius: 14px;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+input,
+textarea {
+  font: inherit;
+  padding: 10px;
+  border: 1px solid #e3e1da;
+  border-radius: 10px;
+  background: #f6f5f1;
+}
+
+textarea {
+  min-height: 80px;
+  resize: vertical;
+}
+
+button {
+  font: inherit;
+  font-weight: bold;
+  background: #0f766e;
+  color: white;
+  border: 0;
+  border-radius: 10px;
+  padding: 12px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #0b5d57;
+}
+
+#list {
+  margin-top: 20px;
+}
+.entry {
+  background: white;
+  border: 1px solid #e3e1da;
+  border-radius: 12px;
+  padding: 12px;
+  margin-bottom: 10px;
+}
+
+.entry h3 {
+  margin: 0 0 6px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.entry small {
+  color: #6b6a65;
+  font-weight: normal;
+}
+#search {
+  width: 100%;
+  margin-top: 20px;
+  box-sizing: border-box;
+}
+
+.del {
+  background: none;
+  color: #b42318;
+  padding: 4px 8px;
+  font-size: 13px;
+}
+
+.del:hover {
+  background: #fde8e6;
+}
